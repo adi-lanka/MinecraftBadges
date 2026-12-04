@@ -1,3 +1,3 @@
 # MinecraftBadges
 
-Minecraft Badges project proposal to Microsoft Executives
+Minecraft Badges project proposal to Microsoft 
